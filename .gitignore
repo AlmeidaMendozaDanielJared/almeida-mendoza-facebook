@@ -1,0 +1,35 @@
+# -----------------------------
+# Python / Django
+# -----------------------------
+
+# Entorno virtual
+venv/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+
+# Archivos de log
+*.log
+
+# Archivos de caché y temporales
+*.pot
+*.pyd
+*.swp
+*.swo
+*.bak
+*.tmp
+*.DS_Store
+
+# Configuración local / secretos
+*.env
+.env
+settings_local.py
+
+# Archivos estáticos compilados (si usas collectstatic)
+staticfiles/
